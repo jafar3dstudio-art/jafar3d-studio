@@ -6,9 +6,16 @@
 <title>Jafar3D Studio – Free 3D Design &amp; STL Repair App for Windows</title>
 <meta name="description" content="Jafar3D Studio is a free Windows app for designing 3D models and repairing STL files for 3D printing. Works offline, no account needed. English, Arabic, Chinese, German, French and Spanish.">
 <link rel="canonical" href="https://jafar3dstudio-art.github.io/jafar3d-studio/">
+<link rel="alternate" hreflang="en" href="https://jafar3dstudio-art.github.io/jafar3d-studio/">
+<link rel="alternate" hreflang="ar" href="https://jafar3dstudio-art.github.io/jafar3d-studio/ar/">
+<link rel="alternate" hreflang="zh" href="https://jafar3dstudio-art.github.io/jafar3d-studio/zh/">
+<link rel="alternate" hreflang="de" href="https://jafar3dstudio-art.github.io/jafar3d-studio/de/">
+<link rel="alternate" hreflang="fr" href="https://jafar3dstudio-art.github.io/jafar3d-studio/fr/">
+<link rel="alternate" hreflang="es" href="https://jafar3dstudio-art.github.io/jafar3d-studio/es/">
+<link rel="alternate" hreflang="x-default" href="https://jafar3dstudio-art.github.io/jafar3d-studio/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Jafar3D Studio – Free 3D Design &amp; STL Repair App">
-<meta property="og:description" content="Free Windows app to design 3D models and fix STL files for 3D printing. Offline, no account, 6 languages including Arabic.">
+<meta property="og:title" content="Jafar3D Studio – Free 3D Design &amp; STL Repair App for Windows">
+<meta property="og:description" content="Jafar3D Studio is a free Windows app for designing 3D models and repairing STL files for 3D printing. Works offline, no account needed. English, Arabic, Chinese, German, French and Spanish.">
 <meta property="og:url" content="https://jafar3dstudio-art.github.io/jafar3d-studio/">
 <meta property="og:image" content="https://jafar3dstudio-art.github.io/jafar3d-studio/promo.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -63,12 +70,12 @@ p{margin:0}a{color:inherit}
       Jafar3D Studio
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#features" data-ar="المزايا">Features</a>
-      <a href="#download" data-ar="التنزيل">Download</a>
-      <a href="#support" data-ar="الدعم">Support</a>
-      <a href="#faq" data-ar="الأسئلة الشائعة">FAQ</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#support">Support</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <button class="lang" id="langBtn" type="button" aria-label="Switch language">عربي</button>
+    <select class="lang" id="langSel" aria-label="Language" onchange="location.href=this.value"><option value="./" selected>English</option><option value="ar/">العربية</option><option value="zh/">中文</option><option value="de/">Deutsch</option><option value="fr/">Français</option><option value="es/">Español</option></select>
   </div>
 </header>
 
@@ -91,14 +98,14 @@ p{margin:0}a{color:inherit}
 <section class="band hero" id="top">
   <div class="in">
     <div class="head">
-      <h1 data-ar="صمّم مجسماتك وأصلحها للطباعة ثلاثية الأبعاد. <b>مجانًا.</b>">Design and fix your 3D prints. <b>Free.</b></h1>
+      <h1>Design and fix your 3D prints. <b>Free.</b></h1>
       <div>
-        <p class="lead" data-ar="Jafar3D Studio تطبيق سهل لنظام Windows لتصميم المجسمات ثلاثية الأبعاد وإصلاح ملفات STL وتجهيزها للطابعة. يعمل دون إنترنت، ولا يحتاج إلى حساب.">Jafar3D Studio is an easy Windows app for designing 3D models, repairing STL files and getting them ready for your printer. It works offline and needs no account.</p>
+        <p class="lead">Jafar3D Studio is an easy Windows app for designing 3D models, repairing STL files and getting them ready for your printer. It works offline and needs no account.</p>
         <div class="acts">
-          <a class="btn pri js-dl" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-ar="تنزيل لنظام Windows">Download for Windows</span></a>
-          <a class="btn sec" href="#features" data-ar="ماذا يمكنه أن يفعل؟">See what it does</a>
+          <a class="btn pri js-dl" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Download for Windows</span></a>
+          <a class="btn sec" href="#features">See what it does</a>
         </div>
-        <p class="meta"><span data-ar="الإصدار">Version</span> <span class="js-ver">1.0.2</span> · Windows 10 / 11 · <span data-ar="مجاني بالكامل">Completely free</span></p>
+        <p class="meta"><span>Version</span> <span class="js-ver">1.0.2</span> · Windows 10 / 11 · <span>Completely free</span></p>
       </div>
     </div>
     <div class="win" role="img" aria-label="Jafar3D Studio window with a gear, a vase and a small house on the build plate">
@@ -168,10 +175,10 @@ p{margin:0}a{color:inherit}
 <section class="band" id="features">
   <div class="in">
     <div class="intro">
-      <h2 data-ar="كل ما تحتاجه من الفكرة إلى الطابعة">Everything from idea to printer</h2>
-      <p data-ar="ابدأ من شكل جاهز أو من صورة أو من ملف STL قديم، ثم عدّله وأصلحه وصدّره إلى برنامج التقطيع الذي تستخدمه.">Start from a ready shape, a photo or an old STL file. Change it, repair it and export it to the slicer you already use.</p>
+      <h2>Everything from idea to printer</h2>
+      <p>Start from a ready shape, a photo or an old STL file. Change it, repair it and export it to the slicer you already use.</p>
     </div>
-    <div class="feats" id="featGrid"></div>
+    <div class="feats" id="featGrid"><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="18" width="16" height="16" rx="3" fill="#F59E0B"/><circle cx="32" cy="14" r="8" fill="#22d3ee"/><path d="M28 40l8-14 8 14z" fill="#ef4444"/></svg><h3>Ready-made shapes</h3><p>Hundreds of shapes in tabs: basic solids, hardware, vehicles, buildings, 150 animals, letters and 100 costume bodies. Drag one onto the plate and resize it.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36L22 8l14 28z" fill="none" stroke="#8A94A6" stroke-width="3" stroke-linejoin="round"/><circle cx="22" cy="26" r="7" fill="#F59E0B"/><path d="M19 26l2 2 4-4" stroke="#1a1205" stroke-width="2" fill="none"/></svg><h3>Fix broken STL files</h3><p>Fill Holes closes gaps automatically or one by one. Simplify Mesh shrinks heavy 3D scans so they open and slice fast.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="10" width="24" height="24" rx="4" fill="#F59E0B"/><circle cx="32" cy="28" r="10" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="4 3"/></svg><h3>Join and cut shapes</h3><p>Group merges solids into one part. Turn any shape into a Cutout to drill holes, slots and text into another.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="10" fill="none" stroke="#F59E0B" stroke-width="5" stroke-dasharray="5 3"/><circle cx="22" cy="22" r="4" fill="#F59E0B"/></svg><h3>Parts you can edit later</h3><p>Boxes, tubes, gears and springs keep their settings. Change the tooth count or round the edges at any time.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="10" width="22" height="18" rx="3" fill="none" stroke="#8A94A6" stroke-width="3"/><circle cx="15" cy="19" r="4" fill="#8A94A6"/><path d="M30 20h6m-3-3l3 3-3 3" stroke="#F59E0B" stroke-width="3" fill="none"/><path d="M36 30l6-4v10l-6 4z" fill="#F59E0B"/></svg><h3>Photo to 3D</h3><p>Turn photos of bottles, jars and other objects into a model, with a smart cutout for busy backgrounds.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M10 6h18l8 8v24H10z" fill="none" stroke="#8A94A6" stroke-width="3" stroke-linejoin="round"/><text x="23" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#F59E0B" font-family="Inter,sans-serif">STL</text></svg><h3>Your files, your language</h3><p>Open and export STL, OBJ, PLY, GLB and 3MF. Use the app in English, Arabic, Chinese, German, French or Spanish.</p></article></div>
   </div>
 </section>
 
@@ -189,12 +196,12 @@ p{margin:0}a{color:inherit}
 <section class="band b3d" id="why">
   <div class="in">
     <div>
-      <h2 data-ar="سهل للمبتدئين، ومفيد للمحترفين">Easy for beginners, useful for makers</h2>
-      <p data-ar="لا يحتاج Jafar3D Studio إلى دورات تدريبية. افتح التطبيق، اسحب شكلًا، غيّر حجمه، ثم صدّره إلى طابعتك. وعندما تحتاج إلى المزيد، تجد أدوات الإصلاح والدمج والقطع جاهزة.">Jafar3D Studio needs no training course. Open the app, drag in a shape, resize it and send it to your printer. When you need more, the repair, join and cut tools are ready.</p>
+      <h2>Easy for beginners, useful for makers</h2>
+      <p>Jafar3D Studio needs no training course. Open the app, drag in a shape, resize it and send it to your printer. When you need more, the repair, join and cut tools are ready.</p>
     </div>
     <div class="scroll">
       <table class="cmp">
-        <tbody id="cmpBody"></tbody>
+        <tbody id="cmpBody"><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Free, with no limits</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Works offline, no account</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Fill holes and repair meshes</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Ready-made shape library</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Editable gears, springs and tubes</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Six languages, including Arabic</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -216,27 +223,27 @@ p{margin:0}a{color:inherit}
 <section class="band dl" id="download">
   <div class="in">
     <div>
-      <h2 data-ar="نزّل Jafar3D Studio">Download Jafar3D Studio</h2>
-      <p style="margin-top:14px;font-size:17px" data-ar="مثبّت واحد يعمل على كل أجهزة Windows ويختار الإصدار المناسب لجهازك تلقائيًا.">One installer for every Windows PC. It picks the right build for your computer by itself.</p>
+      <h2>Download Jafar3D Studio</h2>
+      <p style="margin-top:14px;font-size:17px">One installer for every Windows PC. It picks the right build for your computer by itself.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
-        <a class="btn pri js-dl" id="dlMain" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-ar="تنزيل المثبّت">Download the installer</span></a>
+        <a class="btn pri js-dl" id="dlMain" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Download the installer</span></a>
       </div>
       <p class="note" id="dlNote" style="margin-top:10px;color:#9aa4b5"></p>
       <ol class="steps">
-        <li data-ar="افتح الملف الذي نزّلته.">Open the file you downloaded.</li>
-        <li data-ar="اتبع خطوات المثبّت.">Follow the installer's steps.</li>
-        <li data-ar="شغّل Jafar3D Studio من قائمة ابدأ أو من سطح المكتب.">Start Jafar3D Studio from the Start menu or your desktop.</li>
+        <li>Open the file you downloaded.</li>
+        <li>Follow the installer's steps.</li>
+        <li>Start Jafar3D Studio from the Start menu or your desktop.</li>
       </ol>
-      <p class="warn" data-ar="قد يعرض Windows تحذيرًا لأن البرنامج جديد. اضغط «مزيد من المعلومات» ثم «التشغيل على أي حال».">Windows may show a warning because the app is new. Click "More info", then "Run anyway".</p>
+      <p class="warn">Windows may show a warning because the app is new. Click "More info", then "Run anyway".</p>
     </div>
     <ul class="req">
-      <li><span data-ar="الإصدار">Version</span><span class="js-ver">1.0.2</span></li>
-      <li><span data-ar="النظام">System</span><span>Windows 10 / 11</span></li>
-      <li><span data-ar="المعالج">Processor</span><span>x64 · 32-bit · ARM64</span></li>
-      <li><span data-ar="الإنترنت">Internet</span><span data-ar="غير مطلوب">Not needed</span></li>
-      <li><span data-ar="الحساب">Account</span><span data-ar="غير مطلوب">Not needed</span></li>
-      <li><span data-ar="السعر">Price</span><span data-ar="مجاني">Free</span></li>
-      <li><span data-ar="اللغات">Languages</span><span>English · العربية · 中文 · Deutsch · Français · Español</span></li>
+      <li><span>Version</span><span class="js-ver">1.0.2</span></li>
+      <li><span>System</span><span>Windows 10 / 11</span></li>
+      <li><span>Processor</span><span>x64 · 32-bit · ARM64</span></li>
+      <li><span>Internet</span><span>Not needed</span></li>
+      <li><span>Account</span><span>Not needed</span></li>
+      <li><span>Price</span><span>Free</span></li>
+      <li><span>Languages</span><span>English · العربية · 中文 · Deutsch · Français · Español</span></li>
     </ul>
   </div>
 </section>
@@ -251,11 +258,11 @@ p{margin:0}a{color:inherit}
 <section class="band sup" id="support">
   <div class="in">
     <div>
-      <h2 data-ar="ادعم Jafar3D Studio">Support Jafar3D Studio</h2>
-      <p data-ar="Jafar3D Studio مجاني وسيبقى مجانيًا. يطوّره شخص واحد هو خالد علي جعفري‌پور. إذا وفّر عليك وقتًا أو ساعدك في طباعة شيء تحبه، فإن دعمك يساعد على إضافة أشكال وأدوات ولغات جديدة.">Jafar3D Studio is free and will stay free. It is made by one person, Khalid Ali Jafaripoor. If it saved you time or helped you print something you love, your support pays for new shapes, tools and languages.</p>
+      <h2>Support Jafar3D Studio</h2>
+      <p>Jafar3D Studio is free and will stay free. It is made by one person, Khalid Ali Jafaripoor. If it saved you time or helped you print something you love, your support pays for new shapes, tools and languages.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
-        <a class="btn pri" id="supBtn" href="#support" rel="noopener"><span aria-hidden="true">♥</span> <span data-ar="ادعم المشروع">Support the project</span></a>
-        <a class="btn sec" href="#share" id="shareBtn" data-ar="شارك مع صديق">Tell a friend</a>
+        <a class="btn pri" id="supBtn" href="#support" rel="noopener"><span aria-hidden="true">♥</span> <span>Support the project</span></a>
+        <a class="btn sec" href="#share" id="shareBtn">Tell a friend</a>
       </div>
       <p class="note" id="supNote" style="margin-top:10px"></p>
     </div>
@@ -279,8 +286,8 @@ p{margin:0}a{color:inherit}
 </style>
 <section class="band faq" id="faq">
   <div class="in">
-    <h2 data-ar="أسئلة شائعة">Questions</h2>
-    <div id="faqList"></div>
+    <h2>Questions</h2>
+    <div id="faqList"><details open><summary>Is it really free?</summary><p>Yes. You can use it at home, at school or at work without paying, and you may sell the things you design and print with it.</p></details><details><summary>Will it work with my 3D printer?</summary><p>Yes. Jafar3D Studio exports standard STL, OBJ and 3MF files that every slicer opens, such as PrusaSlicer, Bambu Studio, OrcaSlicer and Cura.</p></details><details><summary>Do I need the internet or an account?</summary><p>No. Everything runs on your computer. Only the optional Photo-to-3D AI services (Meshy or Tripo, with your own key) use the internet.</p></details><details><summary>Why does Windows show a warning?</summary><p>Windows warns about new apps from publishers it doesn&#x27;t know yet. Click &quot;More info&quot;, then &quot;Run anyway&quot;. The warning goes away once the installer is signed.</p></details><details><summary>Can my school use it?</summary><p>Yes, for free, on as many computers as you like. It is a good first 3D design tool for students, and the Arabic interface reads right to left.</p></details><details><summary>Does it run on Mac or Linux?</summary><p>Not yet. Jafar3D Studio is made for Windows 10 and 11.</p></details></div>
   </div>
 </section>
 
@@ -291,8 +298,8 @@ p{margin:0}a{color:inherit}
 </style>
 <footer class="band foot" style="padding-block:28px">
   <div class="in">
-    <p>© 2026 Khalid Ali Jafaripoor · <span data-ar="صُنع Jafar3D Studio وهو مملوك لخالد علي جعفري‌پور.">Jafar3D Studio is created and owned by Khalid Ali Jafaripoor.</span></p>
-    <p><span data-ar="تواصل:">Contact:</span> <a id="mail" href="#">your-email@example.com</a></p>
+    <p>© 2026 Khalid Ali Jafaripoor · <span>Jafar3D Studio is created and owned by Khalid Ali Jafaripoor.</span></p>
+    <p><span>Contact:</span> <a id="mail" href="#">your-email@example.com</a></p>
   </div>
 </footer>
 
@@ -304,43 +311,8 @@ const SUPPORT_URL  = "https://ko-fi.com/khalidjafaripoor";   // your donation pa
 const EMAIL        = "";   // your contact email
 /* ======================================== */
 
-const FEATS = [
-  ["Ready-made shapes","مجسمات جاهزة","Hundreds of shapes in tabs: basic solids, hardware, vehicles, buildings, 150 animals, letters and 100 costume bodies. Drag one onto the plate and resize it.","مئات الأشكال مرتبة في تبويبات: مجسمات أساسية وقطع ميكانيكية ومركبات ومبانٍ و150 حيوانًا وحروف و100 هيكل أزياء. اسحب الشكل إلى السطح وغيّر حجمه.",'<rect x="6" y="18" width="16" height="16" rx="3" fill="#F59E0B"/><circle cx="32" cy="14" r="8" fill="#22d3ee"/><path d="M28 40l8-14 8 14z" fill="#ef4444"/>'],
-  ["Fix broken STL files","إصلاح ملفات STL التالفة","Fill Holes closes gaps automatically or one by one. Simplify Mesh shrinks heavy 3D scans so they open and slice fast.","أداة سد الثقوب تغلق الفجوات تلقائيًا أو واحدة تلو الأخرى، وأداة التبسيط تصغّر عمليات المسح الثقيلة لتفتح وتُقطَّع بسرعة.",'<path d="M8 36L22 8l14 28z" fill="none" stroke="#8A94A6" stroke-width="3" stroke-linejoin="round"/><circle cx="22" cy="26" r="7" fill="#F59E0B"/><path d="M19 26l2 2 4-4" stroke="#1a1205" stroke-width="2" fill="none"/>'],
-  ["Join and cut shapes","دمج الأشكال وقصها","Group merges solids into one part. Turn any shape into a Cutout to drill holes, slots and text into another.","أداة الدمج تجمع المجسمات في قطعة واحدة. حوّل أي شكل إلى قطع لتصنع ثقوبًا وفتحات ونصوصًا داخل شكل آخر.",'<rect x="6" y="10" width="24" height="24" rx="4" fill="#F59E0B"/><circle cx="32" cy="28" r="10" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="4 3"/>'],
-  ["Parts you can edit later","قطع قابلة للتعديل لاحقًا","Boxes, tubes, gears and springs keep their settings. Change the tooth count or round the edges at any time.","الصناديق والأنابيب والتروس والنوابض تحتفظ بإعداداتها. غيّر عدد الأسنان أو دوّر الحواف متى شئت.",'<circle cx="22" cy="22" r="10" fill="none" stroke="#F59E0B" stroke-width="5" stroke-dasharray="5 3"/><circle cx="22" cy="22" r="4" fill="#F59E0B"/>'],
-  ["Photo to 3D","من صورة إلى مجسم","Turn photos of bottles, jars and other objects into a model, with a smart cutout for busy backgrounds.","حوّل صور الزجاجات والأواني وغيرها إلى مجسم، مع قص ذكي للخلفيات المزدحمة.",'<rect x="4" y="10" width="22" height="18" rx="3" fill="none" stroke="#8A94A6" stroke-width="3"/><circle cx="15" cy="19" r="4" fill="#8A94A6"/><path d="M30 20h6m-3-3l3 3-3 3" stroke="#F59E0B" stroke-width="3" fill="none"/><path d="M36 30l6-4v10l-6 4z" fill="#F59E0B"/>'],
-  ["Your files, your language","ملفاتك بلغتك","Open and export STL, OBJ, PLY, GLB and 3MF. Use the app in English, Arabic, Chinese, German, French or Spanish.","افتح وصدّر ملفات STL وOBJ وPLY وGLB و3MF. استخدم التطبيق بالعربية أو الإنجليزية أو الصينية أو الألمانية أو الفرنسية أو الإسبانية.",'<path d="M10 6h18l8 8v24H10z" fill="none" stroke="#8A94A6" stroke-width="3" stroke-linejoin="round"/><text x="23" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#F59E0B" font-family="Inter,sans-serif">STL</text>']
-];
-const CMP = [["Free, with no limits","مجاني دون قيود"],["Works offline, no account","يعمل دون إنترنت ودون حساب"],["Fill holes and repair meshes","سد الثقوب وإصلاح المجسمات"],["Ready-made shape library","مكتبة أشكال جاهزة"],["Editable gears, springs and tubes","تروس ونوابض وأنابيب قابلة للتعديل"],["Six languages, including Arabic","ست لغات منها العربية"]];
-const FAQ = [
-  ["Is it really free?","هل هو مجاني فعلًا؟","Yes. You can use it at home, at school or at work without paying, and you may sell the things you design and print with it.","نعم. يمكنك استخدامه في المنزل أو المدرسة أو العمل دون أن تدفع شيئًا، ويمكنك بيع ما تصممه وتطبعه به."],
-  ["Will it work with my 3D printer?","هل يعمل مع طابعتي؟","Yes. Jafar3D Studio exports standard STL, OBJ and 3MF files that every slicer opens, such as PrusaSlicer, Bambu Studio, OrcaSlicer and Cura.","نعم. يصدّر Jafar3D Studio ملفات STL وOBJ و3MF القياسية التي تفتحها كل برامج التقطيع، مثل PrusaSlicer وBambu Studio وOrcaSlicer وCura."],
-  ["Do I need the internet or an account?","هل أحتاج إلى إنترنت أو حساب؟","No. Everything runs on your computer. Only the optional Photo-to-3D AI services (Meshy or Tripo, with your own key) use the internet.","لا. كل شيء يعمل على جهازك. فقط خدمات الذكاء الاصطناعي الاختيارية لتحويل الصور (Meshy أو Tripo بمفتاحك الخاص) تستخدم الإنترنت."],
-  ["Why does Windows show a warning?","لماذا يظهر تحذير من Windows؟","Windows warns about new apps from publishers it doesn't know yet. Click \"More info\", then \"Run anyway\". The warning goes away once the installer is signed.","يحذّر Windows من التطبيقات الجديدة من ناشرين لا يعرفهم بعد. اضغط «مزيد من المعلومات» ثم «التشغيل على أي حال». يختفي التحذير بعد توقيع المثبّت."],
-  ["Can my school use it?","هل يمكن لمدرستي استخدامه؟","Yes, for free, on as many computers as you like. It is a good first 3D design tool for students, and the Arabic interface reads right to left.","نعم، مجانًا وعلى أي عدد من الأجهزة. إنه أداة مناسبة لبدء التصميم ثلاثي الأبعاد للطلاب، والواجهة العربية تُقرأ من اليمين إلى اليسار."],
-  ["Does it run on Mac or Linux?","هل يعمل على Mac أو Linux؟","Not yet. Jafar3D Studio is made for Windows 10 and 11.","ليس بعد. صُمّم Jafar3D Studio لنظامي Windows 10 و11."]
-];
-
 const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let lang = "en";
-try { if (localStorage.getItem("j3d-lang") === "ar") lang = "ar"; } catch (e) {}
 
-function render(){
-  const ar = lang === "ar";
-  $("#featGrid").innerHTML = FEATS.map(f => `<article class="f"><svg viewBox="0 0 44 44" aria-hidden="true">${f[4]}</svg><h3>${esc(ar?f[1]:f[0])}</h3><p>${esc(ar?f[3]:f[2])}</p></article>`).join("");
-  $("#cmpBody").innerHTML = CMP.map(r => `<tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>${esc(ar?r[1]:r[0])}</td></tr>`).join("");
-  $("#faqList").innerHTML = FAQ.map((q,i) => `<details${i===0?" open":""}><summary>${esc(ar?q[1]:q[0])}</summary><p>${esc(ar?q[3]:q[2])}</p></details>`).join("");
-  document.querySelectorAll("[data-ar]").forEach(el => {
-    if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
-    el.innerHTML = ar ? el.dataset.ar.replace(/<(?!\/?b>)/g,"&lt;") : el.dataset.en;
-  });
-  document.documentElement.lang = ar ? "ar" : "en";
-  document.documentElement.dir = ar ? "rtl" : "ltr";
-  $("#langBtn").textContent = ar ? "English" : "عربي";
-  $("#dlNote").textContent = DOWNLOAD_URL ? "" : (ar ? "رابط التنزيل سيتوفر قريبًا." : "The download link is coming soon.");
-  $("#supNote").textContent = SUPPORT_URL ? "" : (ar ? "صفحة الدعم ستتوفر قريبًا." : "The support page is coming soon.");
-}
 
 function links(){
   document.querySelectorAll(".js-dl").forEach(a => {
@@ -388,19 +360,14 @@ function grid(){
   $("#layers").innerHTML = ly;
 }
 
-$("#langBtn").addEventListener("click", () => {
-  lang = lang === "ar" ? "en" : "ar";
-  try { localStorage.setItem("j3d-lang", lang); } catch (e) {}
-  render();
-});
 $("#shareBtn").addEventListener("click", async e => {
   e.preventDefault();
   const url = location.href.split("#")[0], b = e.currentTarget;
-  try { await navigator.clipboard.writeText(url); b.textContent = lang === "ar" ? "تم نسخ الرابط" : "Link copied"; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; }
   catch (x) { b.textContent = url; }
 });
 
-grid(); render(); links();
+grid(); links();
 }
 </script>
 </body>
