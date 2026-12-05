@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jafar3D Studio – Kostenlose 3D-Design- und STL-Reparatur-App für Windows</title>
+<meta name="description" content="Jafar3D Studio ist eine kostenlose Windows-App zum Entwerfen von 3D-Modellen und Reparieren von STL-Dateien für den 3D-Druck. Offline, ohne Konto, mit deutscher Oberfläche.">
+<link rel="canonical" href="https://jafar3dstudio-art.github.io/jafar3d-studio/de/">
+<link rel="alternate" hreflang="en" href="https://jafar3dstudio-art.github.io/jafar3d-studio/">
+<link rel="alternate" hreflang="ar" href="https://jafar3dstudio-art.github.io/jafar3d-studio/ar/">
+<link rel="alternate" hreflang="zh" href="https://jafar3dstudio-art.github.io/jafar3d-studio/zh/">
+<link rel="alternate" hreflang="de" href="https://jafar3dstudio-art.github.io/jafar3d-studio/de/">
+<link rel="alternate" hreflang="fr" href="https://jafar3dstudio-art.github.io/jafar3d-studio/fr/">
+<link rel="alternate" hreflang="es" href="https://jafar3dstudio-art.github.io/jafar3d-studio/es/">
+<link rel="alternate" hreflang="x-default" href="https://jafar3dstudio-art.github.io/jafar3d-studio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jafar3D Studio – Kostenlose 3D-Design- und STL-Reparatur-App für Windows">
+<meta property="og:description" content="Jafar3D Studio ist eine kostenlose Windows-App zum Entwerfen von 3D-Modellen und Reparieren von STL-Dateien für den 3D-Druck. Offline, ohne Konto, mit deutscher Oberfläche.">
+<meta property="og:url" content="https://jafar3dstudio-art.github.io/jafar3d-studio/de/">
+<meta property="og:image" content="https://jafar3dstudio-art.github.io/jafar3d-studio/promo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Jafar3D Studio","operatingSystem":"Windows 10, Windows 11","applicationCategory":"DesignApplication","description":"Free Windows app for designing 3D models and repairing STL files for 3D printing.","url":"https://jafar3dstudio-art.github.io/jafar3d-studio/","downloadUrl":"https://github.com/jafar3dstudio-art/jafar3d-studio/releases/latest","softwareVersion":"1.0.2","inLanguage":["en","ar","zh","de","fr","es"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Khalid Ali Jafaripoor"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* VOICE  occasion: a product website for a free 3D printing tool, confident and friendly
+   IDEA   the app itself on a printer's build plate: amber on graphite, layer lines, a grid bed
+   PICTURE a large drawn app window with models sitting on the grid bed
+   COLOUR the app's own graphite #121418 and amber #F59E0B, white ground, slate support
+   TYPE   Space Grotesk display + Inter text; IBM Plex Sans Arabic for Arabic
+   LAYOUT title across the top, app window full width beneath; on a phone title, window, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1114);--ink:light-dark(#121418,#e8ecf2);--mut:light-dark(#4b5563,#9aa4b5);--line:light-dark(#e3e6eb,#262b35);--soft:light-dark(#f6f4ef,#161a20);--amber:#F59E0B;--amberk:#1a1205;--g:#121418;--g2:#1A1D24;--g3:#2A2F3A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+:lang(ar) body,:lang(ar) h1,:lang(ar) h2,:lang(ar) h3{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;letter-spacing:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.pri{background:var(--amber);color:var(--amberk)}.btn.pri:hover{background:#fbb733}
+.btn.sec{border-color:currentColor}.btn.sec:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.note{font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--g);color:#e8ecf2;border-bottom:1px solid var(--g3)}
+.top .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 18px "Space Grotesk",Inter,sans-serif;text-decoration:none;margin-inline-end:auto}
+.logo svg{width:32px;height:32px}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;padding:10px 12px;border-radius:8px;color:#c9d1dc;font-size:15px}
+.nav a:hover{background:var(--g3);color:#fff}
+.lang{background:none;border:1px solid var(--g3);color:#e8ecf2;border-radius:8px;min-height:44px;padding:0 14px;font:600 15px "IBM Plex Sans Arabic",Inter,sans-serif;cursor:pointer}
+.lang:hover{border-color:var(--amber)}
+@media(max-width:720px){.nav{display:none}}
+</style>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Jafar3D Studio home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4l24 14v28L32 60 8 46V18z" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linejoin="round"/><path d="M32 32l24-14M32 32L8 18M32 32v28" fill="none" stroke="#F59E0B" stroke-width="3" opacity=".55"/></svg>
+      Jafar3D Studio
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Funktionen</a>
+      <a href="#download">Download</a>
+      <a href="#support">Unterstützen</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <select class="lang" id="langSel" aria-label="Language" onchange="location.href=this.value"><option value="../">English</option><option value="../ar/">العربية</option><option value="../zh/">中文</option><option value="../de/" selected>Deutsch</option><option value="../fr/">Français</option><option value="../es/">Español</option></select>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--g);color:#e8ecf2;padding-bottom:0}
+.hero .head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(38px,5.6vw,64px)}
+.hero h1 b{color:var(--amber);font-weight:700}
+.hero .lead{font-size:18px;color:#c3cbd7;max-width:34em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero .btn.sec{color:#e8ecf2}
+.hero .meta{margin-top:14px;font-size:14px;color:#9aa4b5}
+.win{border-radius:14px 14px 0 0;overflow:hidden;border:1px solid var(--g3);border-bottom:0;background:#0b0d10;box-shadow:0 -1px 0 #3a4150 inset}
+.win svg{display:block;width:100%;height:auto;direction:ltr}
+.win{direction:ltr}
+.gz{animation:bob 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media(max-width:860px){.hero .head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="top">
+  <div class="in">
+    <div class="head">
+      <h1>3D-Drucke entwerfen und reparieren. <b>Kostenlos.</b></h1>
+      <div>
+        <p class="lead">Jafar3D Studio ist eine einfache Windows-App, mit der du 3D-Modelle entwirfst, STL-Dateien reparierst und sie für deinen Drucker vorbereitest. Sie funktioniert offline und braucht kein Konto.</p>
+        <div class="acts">
+          <a class="btn pri js-dl" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Für Windows herunterladen</span></a>
+          <a class="btn sec" href="#features">Was sie kann</a>
+        </div>
+        <p class="meta"><span>Version</span> <span class="js-ver">1.0.2</span> · Windows 10 / 11 · <span>Völlig kostenlos</span></p>
+      </div>
+    </div>
+    <div class="win" role="img" aria-label="Jafar3D Studio window with a gear, a vase and a small house on the build plate">
+      <svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="bed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1f27"/><stop offset="1" stop-color="#232833"/></linearGradient>
+          <linearGradient id="am" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+          <linearGradient id="cy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset=".45" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+          <linearGradient id="wh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cbd5e1"/><stop offset=".5" stop-color="#f1f5f9"/><stop offset="1" stop-color="#94a3b8"/></linearGradient>
+        </defs>
+        <rect width="1200" height="560" fill="#121418"/>
+        <rect width="1200" height="44" fill="#1A1D24"/><rect y="44" width="1200" height="1" fill="#2A2F3A"/>
+        <g fill="#ff5f57"><circle cx="24" cy="22" r="6"/></g><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+        <g font-family="Inter,system-ui,sans-serif" font-size="14" fill="#c9d1dc"><text x="96" y="27" font-weight="700" fill="#e8ecf2">Jafar3D Studio</text><text x="232" y="27">File</text><text x="276" y="27">Edit</text><text x="320" y="27">View</text><text x="368" y="27">Tools</text><text x="420" y="27">Help</text></g>
+        <rect x="1060" y="10" width="124" height="26" rx="6" fill="#F59E0B"/><text x="1122" y="28" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1a1205">Export STL</text>
+        <rect y="45" width="64" height="515" fill="#1A1D24"/><rect x="64" y="45" width="1" height="515" fill="#2A2F3A"/>
+        <g fill="none" stroke="#8A94A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="16" y="62" width="32" height="32" rx="7" fill="#F59E0B" stroke="none"/><path d="M26 72l12 6-6 2-2 6z" stroke="#1a1205"/>
+          <path d="M24 118a8 8 0 1 0 8-8M32 106l2 4-4 1"/><path d="M22 158h20M22 166h20M22 150h20"/><path d="M24 196l8-8 8 8-8 8z"/><path d="M22 236h20l-4-6M42 236l-4 6"/><path d="M24 276h16M32 268v16"/>
+        </g>
+        <rect x="900" y="45" width="300" height="515" fill="#1A1D24"/><rect x="900" y="45" width="1" height="515" fill="#2A2F3A"/>
+        <g font-family="Inter,system-ui,sans-serif"><text x="924" y="80" font-size="15" font-weight="700" fill="#e8ecf2">Shapes</text>
+          <rect x="924" y="94" width="252" height="34" rx="8" fill="#121418" stroke="#2A2F3A"/><text x="940" y="116" font-size="13" fill="#8A94A6">Search all shapes</text>
+          <g font-size="12" fill="#c9d1dc"><rect x="924" y="140" width="64" height="26" rx="13" fill="#F59E0B"/><text x="956" y="157" text-anchor="middle" fill="#1a1205" font-weight="700">Basic</text><text x="1018" y="157" text-anchor="middle">Animals</text><text x="1088" y="157" text-anchor="middle">Hardware</text><text x="1150" y="157" text-anchor="middle">Text</text></g>
+        </g>
+        <g id="tiles"></g>
+        <g transform="translate(482 380)">
+          <path d="M-400 0L0-150 400 0 0 150z" fill="url(#bed)"/>
+          <g id="grid" stroke="#2f3644" stroke-width="1"></g>
+          <path d="M-400 0L0 150 400 0" fill="none" stroke="#3a4150" stroke-width="2"/>
+          <path d="M0 0L-80 30" stroke="#ef4444" stroke-width="3"/><path d="M0 0L80 30" stroke="#22c55e" stroke-width="3"/>
+          <ellipse cx="-170" cy="20" rx="78" ry="30" fill="#000" opacity=".35"/>
+          <g transform="translate(-170 0)">
+            <ellipse cx="0" cy="14" rx="70" ry="27" fill="#b45309"/><rect x="-70" y="-6" width="140" height="20" fill="#b45309"/>
+            <ellipse cx="0" cy="-6" rx="70" ry="27" fill="url(#am)"/><ellipse cx="0" cy="-6" rx="20" ry="8" fill="#7c2d12"/>
+            <g id="teeth" fill="#d97706"></g>
+          </g>
+          <ellipse cx="40" cy="-4" rx="54" ry="20" fill="#000" opacity=".35"/>
+          <path d="M-8-200C-10-170-40-150-44-110c-4 40 4 80 4 104h96c0-24 8-64 4-104-4-40-34-60-36-90z" fill="url(#cy)" transform="translate(40 0)"/>
+          <ellipse cx="40" cy="-200" rx="18" ry="6" fill="#0b3b47"/><ellipse cx="40" cy="-6" rx="48" ry="12" fill="#0e7490" opacity=".7"/>
+          <g transform="translate(220 -10)">
+            <path d="M-60 0L0 24 60 0V-70L0-46-60-70z" fill="url(#wh)"/><path d="M0 24V-46L60-70V0z" fill="#94a3b8"/>
+            <path d="M-66-66L0-130 0-40z" fill="#ef4444"/><path d="M0-130L66-66 0-40z" fill="#b91c1c"/>
+            <rect x="-40" y="-44" width="20" height="30" fill="#334155" transform="skewY(22)"/>
+          </g>
+          <g class="gz">
+            <path d="M-260-82h180v132h-180z" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="7 6" transform="translate(0 -8)"/>
+            <rect x="-268" y="-98" width="16" height="16" rx="3" fill="#F59E0B"/><rect x="-88" y="-98" width="16" height="16" rx="3" fill="#F59E0B"/><rect x="-268" y="34" width="16" height="16" rx="3" fill="#F59E0B"/><rect x="-88" y="34" width="16" height="16" rx="3" fill="#F59E0B"/>
+            <rect x="-240" y="-132" width="132" height="26" rx="6" fill="#121418" stroke="#F59E0B"/><text x="-174" y="-114" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#F59E0B" font-weight="600">Spur Gear · 60 mm</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.f{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.f svg{width:44px;height:44px}
+.f p{color:var(--mut)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.intro p{color:var(--mut);font-size:17px}
+@media(max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.feats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="features">
+  <div class="in">
+    <div class="intro">
+      <h2>Alles von der Idee bis zum Drucker</h2>
+      <p>Starte mit einer fertigen Form, einem Foto oder einer alten STL-Datei. Ändere sie, repariere sie und exportiere sie in deinen gewohnten Slicer.</p>
+    </div>
+    <div class="feats" id="featGrid"><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="18" width="16" height="16" rx="3" fill="#F59E0B"/><circle cx="32" cy="14" r="8" fill="#22d3ee"/><path d="M28 40l8-14 8 14z" fill="#ef4444"/></svg><h3>Fertige Formen</h3><p>Hunderte Formen in Registerkarten: Grundkörper, Hardware, Fahrzeuge, Gebäude, 150 Tiere, Buchstaben und 100 Kostümkörper. Auf die Druckplatte ziehen und Größe anpassen.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36L22 8l14 28z" fill="none" stroke="#8A94A6" stroke-width="3" stroke-linejoin="round"/><circle cx="22" cy="26" r="7" fill="#F59E0B"/><path d="M19 26l2 2 4-4" stroke="#1a1205" stroke-width="2" fill="none"/></svg><h3>Defekte STL-Dateien reparieren</h3><p>„Löcher füllen“ schließt Lücken automatisch oder einzeln. „Netz vereinfachen“ verkleinert schwere 3D-Scans, damit sie schnell öffnen und slicen.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="10" width="24" height="24" rx="4" fill="#F59E0B"/><circle cx="32" cy="28" r="10" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="4 3"/></svg><h3>Formen verbinden und schneiden</h3><p>„Gruppieren“ verbindet Körper zu einem Teil. Jede Form kann zum Ausschnitt werden, für Löcher, Schlitze und Gravuren.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="10" fill="none" stroke="#F59E0B" stroke-width="5" stroke-dasharray="5 3"/><circle cx="22" cy="22" r="4" fill="#F59E0B"/></svg><h3>Teile, die du später änderst</h3><p>Boxen, Rohre, Zahnräder und Federn behalten ihre Einstellungen. Zähnezahl ändern oder Kanten abrunden, jederzeit.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="10" width="22" height="18" rx="3" fill="none" stroke="#8A94A6" stroke-width="3"/><circle cx="15" cy="19" r="4" fill="#8A94A6"/><path d="M30 20h6m-3-3l3 3-3 3" stroke="#F59E0B" stroke-width="3" fill="none"/><path d="M36 30l6-4v10l-6 4z" fill="#F59E0B"/></svg><h3>Foto zu 3D</h3><p>Mach aus Fotos von Flaschen, Gläsern und anderen Objekten ein Modell, mit smartem Freistellen bei unruhigem Hintergrund.</p></article><article class="f"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M10 6h18l8 8v24H10z" fill="none" stroke="#8A94A6" stroke-width="3" stroke-linejoin="round"/><text x="23" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#F59E0B" font-family="Inter,sans-serif">STL</text></svg><h3>Deine Dateien, deine Sprache</h3><p>Öffnet und exportiert STL, OBJ, PLY, GLB und 3MF. Oberfläche auf Deutsch, Englisch, Arabisch, Chinesisch, Französisch und Spanisch.</p></article></div>
+  </div>
+</section>
+
+<style>
+.b3d{background:var(--soft)}
+.b3d .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.b3d p{color:var(--mut);font-size:17px;margin-top:14px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;background:var(--bg);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.cmp th,.cmp td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:start}
+.cmp th{font-weight:600;font-size:14px;color:var(--mut)}
+.cmp td{font-size:16px}
+.y{color:#16a34a;font-weight:700}.n{color:#dc2626;font-weight:700}
+@media(max-width:860px){.b3d .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band b3d" id="why">
+  <div class="in">
+    <div>
+      <h2>Einfach für Einsteiger, nützlich für Maker</h2>
+      <p>Jafar3D Studio braucht keinen Kurs. App öffnen, Form hineinziehen, Größe anpassen und an den Drucker schicken. Wenn du mehr brauchst, stehen die Werkzeuge zum Reparieren, Verbinden und Schneiden bereit.</p>
+    </div>
+    <div class="scroll">
+      <table class="cmp">
+        <tbody id="cmpBody"><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Kostenlos, ohne Einschränkungen</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Offline, ohne Konto</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Löcher füllen und Netze reparieren</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Bibliothek mit fertigen Formen</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Bearbeitbare Zahnräder, Federn und Rohre</td></tr><tr><td class="y" aria-hidden="true" style="width:44px;text-align:center">✓</td><td>Sechs Sprachen, auch Deutsch</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+.dl{background:var(--g);color:#e8ecf2}
+.dl .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.dl p{color:#c3cbd7}
+.dl .btn.sec{color:#e8ecf2}
+.req{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--g3)}
+.req li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--g3);font-size:15px}
+.req li span:first-child{color:#9aa4b5}
+.req li span:last-child{text-align:end}
+.steps{margin:20px 0 0;padding-inline-start:22px;color:#c3cbd7;display:grid;gap:6px}
+.warn{margin-top:18px;padding:14px 16px;border:1px solid var(--g3);border-radius:10px;background:#1A1D24;font-size:15px;color:#c3cbd7}
+@media(max-width:860px){.dl .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dl" id="download">
+  <div class="in">
+    <div>
+      <h2>Jafar3D Studio herunterladen</h2>
+      <p style="margin-top:14px;font-size:17px">Ein Installer für jeden Windows-PC. Er wählt automatisch die passende Version für deinen Computer.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+        <a class="btn pri js-dl" id="dlMain" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Installer herunterladen</span></a>
+      </div>
+      <p class="note" id="dlNote" style="margin-top:10px;color:#9aa4b5"></p>
+      <ol class="steps">
+        <li>Öffne die heruntergeladene Datei.</li>
+        <li>Folge den Schritten des Installers.</li>
+        <li>Starte Jafar3D Studio über das Startmenü oder den Desktop.</li>
+      </ol>
+      <p class="warn">Windows zeigt eventuell eine Warnung, weil die App neu ist. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</p>
+    </div>
+    <ul class="req">
+      <li><span>Version</span><span class="js-ver">1.0.2</span></li>
+      <li><span>System</span><span>Windows 10 / 11</span></li>
+      <li><span>Prozessor</span><span>x64 · 32-bit · ARM64</span></li>
+      <li><span>Internet</span><span>Nicht nötig</span></li>
+      <li><span>Konto</span><span>Nicht nötig</span></li>
+      <li><span>Preis</span><span>Kostenlos</span></li>
+      <li><span>Sprachen</span><span>English · العربية · 中文 · Deutsch · Français · Español</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.sup .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.sup p{color:var(--mut);font-size:17px;margin-top:14px}
+.cup{display:grid;place-items:center;padding:24px;border-radius:18px;background:var(--soft);min-height:260px}
+.cup svg{width:min(260px,70%);height:auto}
+@media(max-width:860px){.sup .in{grid-template-columns:minmax(0,1fr)}.cup{order:-1;min-height:200px}}
+</style>
+<section class="band sup" id="support">
+  <div class="in">
+    <div>
+      <h2>Jafar3D Studio unterstützen</h2>
+      <p>Jafar3D Studio ist kostenlos und bleibt es auch. Die App wird von einer einzigen Person entwickelt, Khalid Ali Jafaripoor. Wenn sie dir Zeit gespart oder beim Drucken geholfen hat, finanziert deine Unterstützung neue Formen, Werkzeuge und Sprachen.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+        <a class="btn pri" id="supBtn" href="#support" rel="noopener"><span aria-hidden="true">♥</span> <span>Projekt unterstützen</span></a>
+        <a class="btn sec" href="#share" id="shareBtn">Einem Freund erzählen</a>
+      </div>
+      <p class="note" id="supNote" style="margin-top:10px"></p>
+    </div>
+    <div class="cup" aria-hidden="true">
+      <svg viewBox="0 0 260 220">
+        <ellipse cx="130" cy="200" rx="100" ry="14" fill="#000" opacity=".12"/>
+        <g id="layers"></g>
+        <path d="M190 90c40-6 46 52 2 56" fill="none" stroke="#d97706" stroke-width="14" stroke-linecap="round"/>
+        <path d="M130 70c-14-18-40-6-28 14l28 26 28-26c12-20-14-32-28-14z" fill="#ef4444"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 56px;align-items:start}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;padding:12px 0;min-height:44px;list-style-position:outside}
+.faq details p{color:var(--mut);padding:0 0 14px}
+@media(max-width:860px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq" id="faq">
+  <div class="in">
+    <h2>Fragen</h2>
+    <div id="faqList"><details open><summary>Ist sie wirklich kostenlos?</summary><p>Ja. Du kannst sie zu Hause, in der Schule oder bei der Arbeit kostenlos nutzen und darfst verkaufen, was du damit entwirfst und druckst.</p></details><details><summary>Funktioniert sie mit meinem 3D-Drucker?</summary><p>Ja. Jafar3D Studio exportiert Standard-STL-, OBJ- und 3MF-Dateien, die jeder Slicer öffnet, zum Beispiel PrusaSlicer, Bambu Studio, OrcaSlicer und Cura.</p></details><details><summary>Brauche ich Internet oder ein Konto?</summary><p>Nein. Alles läuft auf deinem Computer. Nur die optionalen KI-Dienste für Foto zu 3D (Meshy oder Tripo, mit eigenem Schlüssel) nutzen das Internet.</p></details><details><summary>Warum zeigt Windows eine Warnung?</summary><p>Windows warnt bei neuen Apps von Herausgebern, die es noch nicht kennt. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Die Warnung verschwindet, sobald der Installer signiert ist.</p></details><details><summary>Darf meine Schule sie nutzen?</summary><p>Ja, kostenlos und auf beliebig vielen Computern. Sie ist ein gutes erstes 3D-Designwerkzeug für Schüler, mit deutscher Oberfläche.</p></details><details><summary>Läuft sie auf Mac oder Linux?</summary><p>Noch nicht. Jafar3D Studio ist für Windows 10 und 11 gemacht.</p></details></div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--g);color:#9aa4b5;font-size:14px}
+.foot .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:#e8ecf2}
+</style>
+<footer class="band foot" style="padding-block:28px">
+  <div class="in">
+    <p>© 2026 Khalid Ali Jafaripoor · <span>Jafar3D Studio wurde von Khalid Ali Jafaripoor entwickelt und gehört ihm.</span></p>
+    <p><span>Kontakt:</span> <a id="mail" href="#">your-email@example.com</a></p>
+  </div>
+</footer>
+
+<script>
+{
+/* ======== EDIT THESE THREE LINES ======== */
+const DOWNLOAD_URL = "https://github.com/jafar3dstudio-art/jafar3d-studio/releases/latest/download/Jafar3D-Studio-Setup-1.0.2.exe";   // link to the installer, e.g. https://github.com/YOURNAME/jafar3d-studio/releases/latest
+const SUPPORT_URL  = "https://ko-fi.com/khalidjafaripoor";   // your donation page, e.g. https://ko-fi.com/yourname
+const EMAIL        = "";   // your contact email
+/* ======================================== */
+
+const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+
+function links(){
+  document.querySelectorAll(".js-dl").forEach(a => {
+    if (DOWNLOAD_URL) a.href = DOWNLOAD_URL;
+    else if (a.id === "dlMain") { a.removeAttribute("href"); a.setAttribute("aria-disabled","true"); }
+  });
+  const s = $("#supBtn");
+  if (SUPPORT_URL) s.href = SUPPORT_URL; else { s.removeAttribute("href"); s.setAttribute("aria-disabled","true"); }
+  const m = $("#mail");
+  if (EMAIL) { m.href = "mailto:" + EMAIL; m.textContent = EMAIL; } else m.parentElement.hidden = true;
+}
+
+function grid(){
+  const g = $("#grid"); let h = "";
+  for (let i = 1; i < 10; i++){
+    const t = i/10;
+    h += `<line x1="${-400+400*t}" y1="${-150*t}" x2="${400*t}" y2="${150-150*t}"/>`;
+    h += `<line x1="${400-400*t}" y1="${-150*t}" x2="${-400*t}" y2="${150-150*t}"/>`;
+  }
+  g.innerHTML = h;
+  let th = "";
+  for (let k = 0; k < 16; k++){
+    const a = k/16*Math.PI*2, x = Math.cos(a)*72, y = Math.sin(a)*28 - 6;
+    th += `<rect x="${(x-7).toFixed(1)}" y="${(y-6).toFixed(1)}" width="14" height="${y>-6?24:12}" rx="2"/>`;
+  }
+  $("#teeth").innerHTML = th;
+  const cols = ["#F59E0B","#22d3ee","#ef4444","#a78bfa","#34d399","#f472b6","#60a5fa","#fbbf24","#94a3b8"];
+  let tl = "";
+  for (let i = 0; i < 9; i++){
+    const x = 924 + (i%3)*86, y = 182 + Math.floor(i/3)*112, c = cols[i];
+    tl += `<rect x="${x}" y="${y}" width="78" height="100" rx="10" fill="#121418" stroke="${i===0?"#F59E0B":"#2A2F3A"}"/>`;
+    const s = i%4;
+    tl += s===0 ? `<rect x="${x+20}" y="${y+22}" width="38" height="38" rx="5" fill="${c}"/>`
+        : s===1 ? `<circle cx="${x+39}" cy="${y+42}" r="21" fill="${c}"/>`
+        : s===2 ? `<path d="M${x+18} ${y+62}L${x+39} ${y+20}L${x+60} ${y+62}z" fill="${c}"/>`
+        : `<ellipse cx="${x+39}" cy="${y+58}" rx="20" ry="7" fill="${c}"/><rect x="${x+19}" y="${y+26}" width="40" height="32" fill="${c}"/><ellipse cx="${x+39}" cy="${y+26}" rx="20" ry="7" fill="#fff" opacity=".35"/>`;
+    tl += `<rect x="${x+14}" y="${y+78}" width="50" height="7" rx="3.5" fill="#2A2F3A"/>`;
+  }
+  $("#tiles").innerHTML = tl;
+  let ly = "";
+  for (let i = 0; i < 18; i++){
+    const y = 190 - i*6.4, w = 120 - i*0.9;
+    ly += `<rect x="${130-w/2+ (i>13?0:0)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="5.6" rx="2.8" fill="${i%2?"#F59E0B":"#e48b06"}"/>`;
+  }
+  $("#layers").innerHTML = ly;
+}
+
+$("#shareBtn").addEventListener("click", async e => {
+  e.preventDefault();
+  const url = location.href.split("#")[0], b = e.currentTarget;
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link kopiert"; }
+  catch (x) { b.textContent = url; }
+});
+
+grid(); links();
+}
+</script>
+</body>
+</html>
