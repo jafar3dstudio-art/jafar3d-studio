@@ -1,12 +1,12 @@
 {
-  "version": "1.0.3",
-  "date": "7 December 2026",
+  "version": "1.0.4",
+  "date": "9 December 2026",
   "url": "https://www.jafar3dstudio.com/#download",
   "notes": [
-    "Type sizes and positions straight into the Properties panel.",
-    "New editable Screw Thread and Screw Cap shapes for bottles and jars that twist shut.",
-    "Hollow / Shell button: make a shape empty inside with an even wall.",
-    "Cut-away view (C) to see inside your model, and Zoom to fit (F).",
-    "Move shapes with the arrow keys. The app now tells you when a new version is out."
+    "120 new shapes in the library: 40 Hardware parts, 40 Vehicles & Machines and 40 Structures & Scenery.",
+    "Give each shape its own colour in the Properties panel.",
+    "New Intersect button keeps only the part where shapes overlap.",
+    "New editable Ring shape for thin rings and bands.",
+    "Export each shape as its own STL file in one click, and Shift + click to select a range in the object list."
   ]
 }
