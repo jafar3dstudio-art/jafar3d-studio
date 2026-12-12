@@ -1,12 +1,12 @@
 {
-  "version": "1.0.4",
-  "date": "9 December 2026",
+  "version": "1.0.5",
+  "date": "13 December 2026",
   "url": "https://www.jafar3dstudio.com/#download",
   "notes": [
-    "120 new shapes in the library: 40 Hardware parts, 40 Vehicles & Machines and 40 Structures & Scenery.",
-    "Give each shape its own colour in the Properties panel.",
-    "New Intersect button keeps only the part where shapes overlap.",
-    "New editable Ring shape for thin rings and bands.",
-    "Export each shape as its own STL file in one click, and Shift + click to select a range in the object list."
+    "New Glasses category: 70 pairs with arms that really fold – classic, fashion, party and kids styles.",
+    "Hinged Boxes that open and close, and a new Make hinged tool that adds a print-in-place hinge to your own box and lid.",
+    "50 face masks, from friendly and theatre masks to scary ones.",
+    "Motion test, Measure gap, Separate parts, Place on top, exact rotation boxes and a turntable video export.",
+    "Rounded shapes now join and hollow cleanly, Export warns about walls that are too thin, and zooming is smoother."
   ]
 }
